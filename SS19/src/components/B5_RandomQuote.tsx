@@ -4,7 +4,7 @@ type Quote = {
   quote: string;
 };
 
-export default function RandomQuote() {
+export default function B5_RandomQuote() {
   const [state, setState] = useState("");
   const quote: Quote[] = [
     { quote: "Học, học nữa, học mãi"},

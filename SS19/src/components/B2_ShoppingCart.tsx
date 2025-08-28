@@ -6,7 +6,7 @@ const cartItems = [
   { id: 3, name: "Sản phẩm C", price: 150000, quantity: 3 },
 ];
 
-function ShoppingCart() {
+function B2_ShoppingCart() {
   const total = useMemo(() => {
     return cartItems.reduce((sum, item) => sum + item.price * item.quantity, 0);
   }, [cartItems]);
@@ -26,4 +26,4 @@ function ShoppingCart() {
   );
 }
 
-export default ShoppingCart;
+export default B2_ShoppingCart;
